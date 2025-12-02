@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+        <link rel="stylesheet" href="assets/css/styles.css">
+        <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+        <title>Our Services - Trakin Tronics</title>
+
+        <style>
+            :root {
+                --text-gradient: linear-gradient(hsl(45, 70%, 80%), hsl(40, 60%, 65%));
+            }
+            .nav__link {
+                background: none !important; color: var(--white-color) !important; -webkit-background-clip: initial !important; background-clip: initial !important;
+            }
+            .nav__link.active-link,
+            .nav__link:hover {
+                background: var(--text-gradient) !important; color: transparent !important; -webkit-background-clip: text !important; background-clip: text !important;
+            }
+            /* --- Styles for Larger Header Icons --- */
+            .nav__logo {
+                width: 6rem; /* Increased from 1.5rem */
+            }
+            .nav__toggle {
+                font-size: 2rem; /* Increased from 1.2rem */
+            }
+
+            .specs__content.grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 2rem;
+            }
+
+            .specs__data {
+                background-color: var(--container-color);
+                padding: 1.5rem;
+                border-radius: .75rem;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+            .whatsapp-button {
+                display: inline-block;
+                background-color: #25D366;
+                color: white;
+                padding: 10px 15px;
+                border-radius: 5px;
+                text-decoration: none;
+                font-weight: var(--font-semi-bold);
+                margin-top: 1rem;
+            }
+
+            .image-slider {
+                position: relative;
+                width: 100%;
+                aspect-ratio: 16 / 9; /* Recommended aspect ratio */
+                overflow: hidden;
+                margin-top: 1rem;
+                border-radius: .5rem;
+            }
+
+            .slider-track {
+                display: flex;
+                height: 100%;
+                transition: transform 0.5s ease-in-out;
+            }
+
+            .slider-track img {
+                flex-shrink: 0;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+        </style>
+    </head>
+    <body>
+        <header class="header scroll-header" id="header">
+             <nav class="nav container">
+                <a href="index.html" class="nav__logo"><img src="assets/img/logo.png" alt=""></a>
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+                        <li class="nav__item"><a href="services.html" class="nav__link active-link">Services</a></li>
+                        <li class="nav__item"><a href="about.html" class="nav__link">About Us</a></li>
+                        <li class="nav__item"><a href="contact.html" class="nav__link">Contact</a></li>
+                    </ul>
+                     <div class="nav__close" id="nav-close"><i class="ri-close-line"></i></div>
+                </div>
+                <div class="nav__toggle" id="nav-toggle"><i class="ri-function-line"></i></div>
+            </nav>
+        </header>
+
+        <main class="main">
+            <section class="specs section" id="services-list">
+                <h2 class="section__title section__title-gradient">Our Services</h2>
+                <div class="specs__container container">
+                    <div class="specs__content grid">
+                        <div class="specs__data" id="internship">
+                            <div>
+                                <i class="ri-lightbulb-flash-line specs__icon"></i>
+                                <h3 class="specs__title">Internship Program</h3>
+                                <span class="specs__subtitle">Hands-on experience in electronics, embedded systems, and product development.</span>
+                                <div class="image-slider">
+                                    <div class="slider-track">
+                                        <img src="assets/img/internship/WhatsApp Image 2025-08-08 at 5.11.52 PM(1).jpeg" alt="Internship Image 1">
+                                        <img src="assets/img/internship/WhatsApp Image 2025-08-08 at 5.11.52 PM.jpeg" alt="Internship Image 2">
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/qr/C6EA67SW3QG7M1" target="_blank" class="whatsapp-button">Contact on WhatsApp</a>
+                        </div>
+
+                        <div class="specs__data" id="pcb">
+                            <div>
+                                <i class="ri-cpu-line specs__icon"></i>
+                                <h3 class="specs__title">PCB Manufacturing & Designing</h3>
+                                <span class="specs__subtitle">End-to-end solutions for custom PCB design and fabrication, from concept to creation.</span>
+                                 <div class="image-slider">
+                                    <div class="slider-track">
+                                        <img src="assets/img/pcb/WhatsApp Image 2025-08-08 at 5.01.07 PM.jpeg" alt="PCB Image 1">
+                                        <img src="assets/img/pcb/WhatsApp Image 2025-08-08 at 5.02.15 PM.jpeg" alt="PCB Image 2">
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/qr/C6EA67SW3QG7M1" target="_blank" class="whatsapp-button">Contact on WhatsApp</a>
+                        </div>
+
+                        <div class="specs__data" id="3d-printing">
+                            <div>
+                                <i class="ri-printer-cloud-line specs__icon"></i>
+                                <h3 class="specs__title">3D Printing & Manufacturing</h3>
+                                <span class="specs__subtitle">High-precision 3D design and prototyping services to bring your ideas to life.</span>
+                                <div class="image-slider">
+                                    <div class="slider-track">
+                                        <img src="assets/img/print/WhatsApp Image 2025-08-08 at 5.19.36 PM(1).jpeg" alt="3D Printing Image 1">
+                                        <img src="assets/img/print/image-8.jpg" alt="3D Printing Image 2">
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/qr/C6EA67SW3QG7M1" target="_blank" class="whatsapp-button">Contact on WhatsApp</a>
+                        </div>
+
+                        <div class="specs__data" id="workshops">
+                            <div>
+                                <i class="ri-community-line specs__icon"></i>
+                                <h3 class="specs__title">College Workshops</h3>
+                                <span class="specs__subtitle">Interactive and engaging technical workshops to foster innovation and practical learning.</span>
+                                <div class="image-slider">
+                                    <div class="slider-track">
+                                        <img src="assets/img/workshop/tmsitting.jpg" alt="Workshops Image 1">
+                                        <img src="assets/img/workshop/all.jpg" alt="Workshops Image 2">
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/1234567890?text=I'm%20interested%20in%20the%20College%20Workshops" target="_blank" class="whatsapp-button">Contact on WhatsApp</a>
+                        </div>
+
+                        <div class="specs__data" id="diy-kits">
+                            <div>
+                                <i class="ri-tools-line specs__icon"></i>
+                                <h3 class="specs__title">DIY Vision Kits</h3>
+                                <span class="specs__subtitle">Kits to help students and enthusiasts explore electronics, IoT, and automation.</span>
+                                <div class="image-slider">
+                                    <div class="slider-track">
+                                        <img src="assets/img/kit/WhatsApp Image 2025-08-08 at 5.11.52 PM(1).jpeg" alt="DIY Kit Image 1">
+                                        <img src="assets/img/kit/WhatsApp Image 2025-08-08 at 5.11.52 PM.jpeg" alt="DIY Kit Image 2">
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/qr/C6EA67SW3QG7M1" target="_blank" class="whatsapp-button">Contact on WhatsApp</a>
+                        </div>
+
+                        <div class="specs__data" id="engg-projects">
+                            <div>
+                                <i class="ri-graduation-cap-line specs__icon"></i>
+                                <h3 class="specs__title">Engineering College Projects</h3>
+                                <span class="specs__subtitle">Complete guidance and development support for academic projects.</span>
+                                <div class="image-slider">
+                                    <div class="slider-track">
+                                        <img src="assets/img/project/WhatsApp Image 2025-08-08 at 5.15.23 PM.jpeg" alt="Engineering Project Image 1">
+                                        <img src="assets/img/project/WhatsApp Image 2025-08-08 at 5.15.24 PM.jpeg" alt="Engineering Project Image 2">
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="https://wa.me/qr/C6EA67SW3QG7M1" target="_blank" class="whatsapp-button">Contact on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+
+        <footer class="footer section">
+             <div class="footer__container container grid">
+                <a href="index.html" class="footer__logo"><img src="assets/img/logo.png" alt=""></a>
+                <div class="footer__content">
+                    <h3 class="footer__title">Services</h3>
+                    <ul class="footer__links">
+                        <li><a href="services.html#internship" class="footer__link">Internship Program</a></li>
+                        <li><a href="services.html#pcb" class="footer__link">PCB Manufacturing</a></li>
+                        <li><a href="services.html#3d-printing" class="footer__link">3D Printing</a></li>
+                        <li><a href="services.html#diy-kits" class="footer__link">DIY Vision Kits</a></li>
+                    </ul>
+                </div>
+                <div class="footer__content">
+                    <h3 class="footer__title">Support</h3>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Product help</a></li>
+                        <li><a href="#" class="footer__link">Register</a></li>
+                        <li><a href="#" class="footer__link">Updates</a></li>
+                        <li><a href="#" class="footer__link">Provides</a></li>
+                    </ul>
+                </div>
+                <div class="footer__content">
+                    <form action="" class="footer__form">
+                        <input type="email" placeholder="Email" class="footer__input">
+                        <button class="button button--flex"><i class="ri-send-plane-line button__icon"></i> Subscribe</button>
+                    </form>
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/" target="_blank" class="footer__social-link"><i class="ri-facebook-fill"></i></a>
+                        <a href="https://www.instagram.com/trakintronics_projects/?igsh=MXQ3NXBhaGk1NWdocA%3D%3D" target="_blank" class="footer__social-link"><i class="ri-instagram-line"></i></a>
+                        <a href="https://twitter.com/" target="_blank" class="footer__social-link"><i class="ri-twitter-line"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="footer__copy"><a href="#" class="footer__copy-link">&#169; Trakin Tronics. All right reserved</a></p>
+        </footer>
+        
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="assets/js/main.js"></script>
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                const sliders = document.querySelectorAll('.image-slider');
+
+                sliders.forEach(slider => {
+                    const track = slider.querySelector('.slider-track');
+                    const images = Array.from(track.querySelectorAll('img'));
+                    
+                    if (images.length > 1) {
+                         // Clone images for a seamless loop
+                        images.forEach(img => {
+                            const clone = img.cloneNode(true);
+                            track.appendChild(clone);
+                        });
+
+                        let index = 0;
+                        setInterval(() => {
+                            index++;
+                            track.style.transition = 'transform 0.5s ease-in-out';
+                            track.style.transform = `translateX(-${index * 100}%)`;
+
+                            if (index >= images.length) {
+                                setTimeout(() => {
+                                    track.style.transition = 'none';
+                                    track.style.transform = 'translateX(0)';
+                                    index = 0;
+                                }, 500);
+                            }
+                        }, 3000); // Change image every 3 seconds
+                    }
+                });
+            });
+        </script>
+    </body>
+    </html>
